@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8"> <!-- Codificación de caracteres en español -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Diseño responsivo -->
+  <title>Iniciar Sesión</title> <!-- Título que aparece en la pestaña -->
+
+  <!-- Bootstrap para estilos rápidos y responsivos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+
+<body class="body-flex"> <!-- Clase opcional para estilos generales -->
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container my-5"> <!-- Contenedor centrado con margen vertical -->
+    <h1 class="text-center mb-4">Iniciar Sesión</h1>
+
+    <!-- FORMULARIO DE LOGIN -->
+    <form id="form-login" novalidate> <!-- 'novalidate' desactiva validación HTML5 para personalizarla -->
+
+      <!-- INPUT de Email -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo electrónico</label>
+        <input type="email" class="form-control" id="email" required>
+        <div class="invalid-feedback">Correo requerido.</div>
+      </div>
+
+      <!-- INPUT de Contraseña -->
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input type="password" class="form-control" id="password" required>
+        <div class="invalid-feedback">Contraseña requerida.</div>
+      </div>
+
+      <!-- BOTONES: Ingresar y Registro -->
+      <div class="d-flex justify-content-between">
+        <button type="submit" class="btn btn-primary">Ingresar</button>
+        <a href="registro.html" class="btn btn-outline-secondary">Registrarse</a>
+      </div>
+
+      <!-- Enlace para recuperación de contraseña -->
+      <div class="text-center mt-3">
+        <a href="recuperar.html">¿Olvidaste tu contraseña?</a>
+      </div>
+
+    </form>
+  </main>
+
+  <!-- SCRIPTS -->
+  <script src="js/validaciones.js"></script> <!-- Validaciones de campos (aunque no se usa explícitamente aquí) -->
+  <script src="js/auth.js"></script> <!-- Lógica de login y creación de admin -->
+  <script src="js/sesion.js"></script> <!-- Navbar dinámica según sesión (aunque no visible aquí) -->
+  <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+</body>
+
+</html>

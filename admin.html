@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-CL"><!-- Lang: especifica el idioma principal del contenido de una página. -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Codificación de caracteres para mostrar acentos, ñ, etc. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Escala y ancho para móviles -->
+  <title>Panel de administración</title>
+
+  <!-- Hoja de estilos personalizada -->
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Bootstrap 5: estilos y componentes responsive -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Marca / Título -->
+      <a class="navbar-brand" href="index.html">Lectura Nómada</a>
+
+      <!-- Botón hamburguesa (para móviles) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+          class="navbar-toggler-icon"></span></button>
+
+      <!-- Contenido colapsable del navbar -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Menú de navegación -->
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="categoria-comics.html">CÓMICS</a></li>
+          <li class="nav-item"><a class="nav-link" href="categoria-mangas.html">MANGAS</a></li>
+          <li class="nav-item"><a class="nav-link" href="categoria-libros.html">LIBROS</a></li>
+          <li class="nav-item"><a class="nav-link" href="categoria-novelas.html">NOVELAS</a></li>
+        </ul>
+
+        <!-- Buscador -->
+        <form class="d-flex me-3" role="search">
+          <input class="form-control me-2 rounded-pill" type="search" aria-label="Buscar">
+          <button class="btn btn-light rounded-pill" type="submit"><img src="img/buscar.png" alt="Buscar"
+              class="mx-auto d-block"></button>
+        </form>
+
+        <!-- Botones que aparecen solo si no hay sesión -->
+        <div id="botones-sesion" class="d-flex">
+          <button type="button" class="btn btn-light rounded-pill me-2" id="btn-admin">Panel</button>
+          <button type="button" class="btn btn-light rounded-pill me-2" id="btn-perfil">Perfil</button>
+          <button type="button" class="btn btn-light rounded-pill me-2" id="btn-carrito">Carrito</button>
+          <button type="button" class="btn btn-light rounded-pill me-2" id="btn-login">Iniciar sesión</button>
+          <button type="button" class="btn btn-light rounded-pill" id="btn-registro">Registrarse</button>
+          <button type="button" class=" btn btn-light rounded-pill me-2" id="btn-cerrar">Cerrar
+            sesión</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container my-5">
+    <h1 class="text-center mb-4">Panel de administración</h1>
+
+    <!-- Formulario para agregar productos -->
+    <h4 class="mb-4">Agregar nuevo producto</h4>
+    <form id="form-producto" class="row g-3 mb-4">
+      <div class="col-md-4">
+        <input type="text" class="form-control rounded-pill" id="nombre" placeholder="Nombre del producto" required>
+      </div>
+      <div class="col-md-3">
+        <input type="text" class="form-control rounded-pill" id="categoria" placeholder="Categoría" required>
+      </div>
+      <div class="col-md-2">
+        <input type="number" class="form-control rounded-pill" id="precio" placeholder="Precio" required>
+      </div>
+      <div class="col-md-2">
+        <input type="number" class="form-control rounded-pill" id="stock" placeholder="Stock" required>
+      </div>
+      <div class="col-md-6">
+        <input type="text" class="form-control rounded-pill" id="imagen" placeholder="URL de imagen" required>
+      </div>
+      <div class="col-md-2">
+        <button type="submit" class="btn btn-dark rounded-pill">Agregar producto</button>
+      </div>
+    </form>
+
+    <!-- Tabla de productos -->
+    <h4 class="mb-3">Lista de productos</h4>
+    <div class="table-responsive">
+      <table class="table table-sm align-middle">
+        <thead class="table-dark">
+          <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Imagen</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-productos">
+          <!-- Se llena con JS -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 - Todos los derechos reservados.</p>
+  </footer>
+
+
+  <!-- Archivos JS -->
+  <script src="js/sesion.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</body>
+
+</html>

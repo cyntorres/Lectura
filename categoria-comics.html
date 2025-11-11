@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es-CL"><!-- Lang: especifica el idioma principal del contenido de una página. -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Codificación de caracteres para mostrar acentos, ñ, etc. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Escala y ancho para móviles -->
+    <title>Lectura Nómada</title> <!-- Título del sitio web -->
+
+    <!-- Hoja de estilos personalizada -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Bootstrap 5: estilos y componentes responsive -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <!-- Marca / Título -->
+            <a class="navbar-brand" href="index.html">Lectura Nómada</a>
+
+            <!-- Botón hamburguesa (para móviles) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+
+            <!-- Contenido colapsable del navbar -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Menú de navegación -->
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item"><a class="nav-link" href="categoria-comics.html">CÓMICS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categoria-mangas.html">MANGAS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categoria-libros.html">LIBROS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categoria-novelas.html">NOVELAS</a></li>
+                </ul>
+
+                <!-- Buscador -->
+                <form class="d-flex me-3" role="search">
+                    <input class="form-control me-2 rounded-pill" type="search" aria-label="Buscar" placeholder="Buscar...">
+                    <button class="btn btn-light rounded-pill" type="submit"><img src="img/buscar.png" alt="Buscar" class="mx-auto d-block"></button>
+                </form>
+
+                <!-- Botones que aparecen solo si no hay sesión -->
+                <div id="botones-sesion" class="d-flex">
+                    <button type="button" class="btn btn-light rounded-pill me-2" id="btn-admin">Panel</button>
+                    <button type="button" class="btn btn-light rounded-pill me-2" id="btn-perfil"><i class="bi bi-person-circle"></i></button>
+                    <!-- <button type="button" class="btn btn-light rounded-pill me-2" id="btn-perfil">Perfil</button> -->
+                    <button type="button" class="btn btn-light rounded-pill me-2" id="btn-carrito"><i class="bi bi-cart"></i></button>
+                    <button type="button" class="btn btn-light rounded-pill me-2" id="btn-login">Iniciar sesión</button>
+                    <button type="button" class="btn btn-light rounded-pill" id="btn-registro">Registrarse</button>
+                    <button type="button" class=" btn btn-light rounded-pill me-2" id="btn-cerrar">Cerrar
+                        sesión</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <!-- SECCIÓN DE CATEGORÍAS -->
+        <section class="row text-center mt-5">
+
+            <div class="container my-4">
+                <div id="contenedor-productos" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3">
+                    <!-- Tarjetas de productos se insertan aquí -->
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2025 - Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Scripts: Bootstrap y lógica de sesión -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/sesion.js"></script>
+    <script src="js/tarjetas.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+</html>
